@@ -4,6 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Unau updates</title>
     <item>
+      <title>Unau 0.3.0-beta.1</title>
+      <sparkle:version>31</sparkle:version>
+      <sparkle:shortVersionString>0.3.0-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>preview</sparkle:channel>
+      <description>{
+  "zh-Hans": "• 全新「专注场景」与单屏心流：新增阅读与写作、AI 编程、体面开会、自由桌面四种一键专注场景（支持从枝头菜单、工具浮层与菜单栏右键切换），自动联动柔和专注衬底/副屏压暗、会议静音微动效声景与 65/35 偏好分屏，切回自由桌面自动干净复位；新增「单屏快捷并排」，单屏 MacBook 可一键按 65/35、50/50 或 35/65 并排最近两扇窗并随时撤销。\n• 原版松墨心形脸小树懒与慢节奏陪伴：枝头与全应用微徽章统一升级为原版松墨心形脸 Unau，静息闭眼打盹（0% CPU）、浏览睁眼、轻点枝头小树懒会笑成月牙眼并伴随轻木叩与阻尼晃动；专注期间在枝头自然长出 1 至 3 片嫩芽，满 45 分钟温和提示一键轻收久未碰过的闲置杂窗；参考纸条顶边可选开启原版小树懒「探头扶纸」装饰。\n• 根治窗口空白预览与全端工艺打磨：修复宽扁便签居中裁剪露出纯色空白的问题（改为左上角对齐），过滤全透明空白帧并为 macOS 26+ 加入 SCStream 与 SCScreenshotManager 双路抓图互备（解决 NetEaseMusic、WeRead 等后台/Electron 窗口白屏）；统一全应用按钮与徽章触感，修复 macOS 27 胶囊描边竖线伪影与 Peek 宽扁窗口自适应高度。\n\n本预发布版目前尚未取得 Apple 公证。更新后，macOS 可能需要你重新确认辅助功能或屏幕录制权限；现有的试用或正式授权会保留在钥匙串中。",
+  "en": "• Focus Scenes &amp; Single-Screen MacBook Flow: Introduces one-click Focus Scenes (Reading &amp; Writing, AI Coding, Meeting Ready, and Free Desktop) from the shelf menu, quick tools, and menu bar, automatically coordinating focus veils/secondary dimming, meeting audio muting, and preferred split ratios with clean restoration on exit. Adds Quick Single-Screen Split to pair your two most recent windows at 65/35, 50/50, or 35/65 in one click with full undo.\n• Canonical Pine-Ink Unau Sloth &amp; Gentle Wind-Down: Unifies the shelf and native emblems with Unau's iconic pine-ink heart-faced sloth (sleeping at 0% idle CPU, waking as you browse, and beaming with a joyful damped swing and soft wood tap when clicked). Focus sessions gently grow 1 to 3 branch sprout buds and offer calm one-click idle window cleanup after 45 minutes; Reference Slips now feature an optional peeking Unau crest along the top header.\n• Blank-Preview Fixes &amp; Unified Native Craft: Fixes wide sticky notes cropping to solid blank color via top-leading alignment, rejects transparent blank frames, and adds two-stage SCStream/SCScreenshotManager fallback capture on macOS 26+ for background and Electron apps. Harmonizes native button tactility across all windows, eliminates macOS 27 capsule tangent stroke artifacts, and adapts Peek height for wide aspect ratios.\n\nThis prerelease is ad-hoc signed and not Apple-notarized. After updating, macOS may ask you to confirm Accessibility or Screen Recording access again; your existing trial or license remains in Keychain.",
+  "ja": "• 新機能「集中シーン」と単一画面 MacBook フロー：読書と執筆・AI コーディング・会議モード・自由なデスクトップの 4 シーンをシェルフやツールからワンクリック切替。背景の減光や会議時の効果音ミュートを自動連携し、終了時はきれいに元へ戻します。最近の 2 ウインドウを 65/35・50/50・35/65 で即座に並べる単一画面クイック分割（取り消し対応）も追加しました。\n• 公式の松墨 Unau ナマケモノと穏やかな片付け案内：枝先と各アイコンを象徴的な松墨シルエットとハート形のクリーム顔へ統一（静止時 0% CPU で居眠りし、操作時に目覚め、クリックすると嬉しそうに揺れて軽やかな木音を鳴らします）。集中中は 1〜3 枚の若芽が育ち、45 分経過時に休止ウインドウのやさしい片付けを提案。参照メモ上部にも顔を覗かせる Unau 装飾（設定で切替可）を追加しました。\n• 空白プレビューの根本修正と全体の仕上げ：横長メモが単色空白になる切り抜きを左上基準へ修正し、透明フレーム除外と macOS 26 以降の二段階キャプチャ補完によりバックグラウンドや Electron アプリの白紙を解消。全画面のボタン触感統一、macOS 27 のカプセル縦線ノイズ修正、横長 Peek 高さ最適化も反映しました。\n\nこのプレリリース版はアドホック署名であり、Apple の公証は受けていません。更新後にアクセシビリティまたは画面収録の許可を改めて求められる場合がありますが、既存の試用やライセンスはキーチェーンに保持されます。"
+}
+</description>
+      <enclosure url="https://github.com/tiandankanfeng/Unau-Updates/releases/download/v0.3.0-beta.1/unau-0.3.0-beta.1-macos-universal.dmg" length="16927509" type="application/octet-stream" sparkle:edSignature="EJZQs4pahYiFB2xYsMHpbkQftgEjZqnEWZ135JULBblgBaWoxgNxvx7nSsmq2i8wKYFPcLIKXgz4twESWwrbDA=="></enclosure>
+    </item>
+    <item>
       <title>Unau 0.2.1-beta.3</title>
       <sparkle:version>30</sparkle:version>
       <sparkle:shortVersionString>0.2.1-beta.3</sparkle:shortVersionString>
@@ -252,6 +266,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: /+tWlQ2tb7SMtQOJFVr3mjhV5Eg3J+wffaDTSnukK8V78uGtFcvoqTiC/kCW3csGGua2ud3c73niRgT4asMnCQ==
-length: 83584
+edSignature: aM5GI+yfbK2w2n/F7dp9q7XyEQEjKn3lH6WrwPAep5HmjAa/t9KhkZJa/KszSj9EATax9a6WWPQ+VCEgKRgkDA==
+length: 89152
 -->
