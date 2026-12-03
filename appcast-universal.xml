@@ -4,6 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Unau updates</title>
     <item>
+      <title>Unau 0.3.0-beta.2</title>
+      <sparkle:version>32</sparkle:version>
+      <sparkle:shortVersionString>0.3.0-beta.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>preview</sparkle:channel>
+      <description>{
+  "zh-Hans": "• 枝头大号小树懒舞台、暖瓷轻语与飘落枝叶：宽屏枝头在玻璃顶篷左侧开辟独立舞台，原版松墨心形脸小树懒放大展示，自由桌面静息打盹时浮出细微 z 呼吸字母（0% 空闲 CPU）；正下方新增暖瓷轻语气泡随专注场景切换台词，点击树懒或气泡可轮换 5 句轻语并抖落橄榄绿与银杏金叶粒子。\n• 专注场景一层直达、顶栏柔暗按钮与底部快捷分屏条：顶部工具栏直接提供「柔暗衬底 / 柔暗副屏」一键按钮，点开左侧场景胶囊可直接一层切换全部 4 个专注场景；玻璃顶篷正下方常驻悬浮暖瓷快捷分屏条（50/50、65/35、35/65、互换、撤销与轻收桌），打开枝头即刻可用。\n• 参考纸条真·顶边外探头与右缘「随手窗」松绿书签：参考纸条升级为透明顶缘浮窗，小树懒圆脑袋从顶边外探出、双爪真实搭扣在卡片框沿，底栏操作统一为松绿色系；新增屏幕右缘紧贴停靠的「随手窗」竖排松绿轻书签（设置中可随时开关），点击不抢焦点即可召唤或送回随手窗。\n• 菜单栏动态场景胶囊与树懒收桌卡片：切入专注场景后菜单栏延展显示「小树懒 + 场景名」，退出自由桌面自动收合；闲置窗口清场卡片升级为带小树懒主视觉与温和文案的收桌卡片，新增 15 分钟档位与松绿主按钮「帮我轻轻收上枝头」，并可从枝头快捷条与常用工具一键直达。\n\n本预发布版目前尚未取得 Apple 公证。更新后，macOS 可能需要你重新确认辅助功能或屏幕录制权限；现有的试用或正式授权会保留在钥匙串中。",
+  "en": "• Dedicated Left Sloth Lounge, Porcelain Whisper Bubble &amp; Falling Leaves: Wide shelves now give Unau's canonical pine-ink sloth a dedicated left stage with subtle nap z glyphs in Free Desktop (0% idle CPU), a warm porcelain whisper bubble that adapts to each Focus Scene, and a click interaction that cycles playful quotes while fluttering damped olive and ginkgo leaf particles.\n• Upfront Focus Scenes, Veil Toggle &amp; Floating Quick-Split Bar: Adds a direct Focus Veil / Dim Side button right in the shelf toolbar, lifts all four Focus Scenes to the top level of the scope menu, and places a floating porcelain Quick-Split Bar (50/50, 65/35, 35/65, Swap, Undo, and Tidy) directly beneath the glass pavilion.\n• True Outer-Rim Peeking Reference Slips &amp; Right-Edge Companion Tab: Reference Slips now use a transparent-top floating panel so Unau's head peeks behind the upper edge while both plump paws grip over the border, paired with pine-tinted bottom controls. Adds an optional right-edge pine Companion bookmark tab (toggleable in Settings) to summon or return your companion window in one non-activating click.\n• Dynamic Menu Bar Scene Pill &amp; Sloth Tidy-Up Card: The menu bar expands to show your active Focus Scene title beside Unau and collapses cleanly in Free Desktop. Idle window cleanup is refreshed with a friendly sloth banner, a new 15-minute threshold, a primary pine tidy button, and one-click access from both the shelf bar and Tools popover.\n\nThis prerelease is ad-hoc signed and not Apple-notarized. After updating, macOS may ask you to confirm Accessibility or Screen Recording access again; your existing trial or license remains in Keychain.",
+  "ja": "• 枝先の大きな Unau ステージ・ささやき吹き出し・舞い落ちる葉：広い画面では左肩に専用スペースを設け、公式の松墨シルエット Unau を大きく配置。自由デスクトップでは静かに z と居眠りし（待機時 0% CPU）、下の磁器風吹き出しは集中シーンに応じて言葉が変化。クリックすると 5 種類のセリフが巡り、オリーブと銀杏の葉がふわりと舞います。\n• 集中シーンの直達化・柔暗幕ボタン・下部クイック分割バー：上部ツールバーに「柔暗幕 / 副画面暗」ボタンを直接配置し、左メニュー最上段から 4 つの集中シーンをワンクリック切替。ガラス天蓋の真下に 50/50・65/35・35/65・入替・戻す・軽整理のフローティングバーを常設しました。\n• 参照メモの外縁ひょっこり装飾＆画面右端「サブ窓」タブ：参照メモを透明上縁パネルへ刷新し、Unau が枠の外から顔を覗かせて両手で上辺をつかむ造形に。相棒ウインドウ設定中は画面右端に松緑の縦書き「サブ窓」タブを添え、フォーカスを奪わずワンクリックで呼び出し・収納できます（設定で切替可）。\n• メニューバーの動的シーン表示とやさしい片付けカード：集中シーン中はメニューバーにシーン名を併記し、終了時はアイコンのみへ自動収納。休止ウインドウ整理画面を Unau の主ビジュアルと穏やかな案内へ刷新し、15 分の選択肢と「そっと枝先へしまう」ボタンを追加しました。\n\nこのプレリリース版はアドホック署名であり、Apple の公証は受けていません。更新後にアクセシビリティまたは画面収録の許可を改めて求められる場合がありますが、既存の試用やライセンスはキーチェーンに保持されます。"
+}
+</description>
+      <enclosure url="https://github.com/tiandankanfeng/Unau-Updates/releases/download/v0.3.0-beta.2/unau-0.3.0-beta.2-macos-universal.dmg" length="17472747" type="application/octet-stream" sparkle:edSignature="2sS1GhaLdHbvxJQke3S5szxx7b2n55e6JXeWD8R3JXMuk5MYR1Ejrgr9qGqDASLF6GBvcxpsI/i0lwzhSj5EAA=="></enclosure>
+    </item>
+    <item>
       <title>Unau 0.3.0-beta.1</title>
       <sparkle:version>31</sparkle:version>
       <sparkle:shortVersionString>0.3.0-beta.1</sparkle:shortVersionString>
@@ -266,6 +280,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: aM5GI+yfbK2w2n/F7dp9q7XyEQEjKn3lH6WrwPAep5HmjAa/t9KhkZJa/KszSj9EATax9a6WWPQ+VCEgKRgkDA==
-length: 89152
+edSignature: YMwkQLthgbkCv5hz2FcN5gVcCKYAP/emi8OWzvbSvh3j3BIkv6fDBAaeKpplUA5Imn5dTrHhumyUg/Xsor2iDQ==
+length: 95222
 -->
