@@ -4,6 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Unau updates</title>
     <item>
+      <title>Unau 0.3.0</title>
+      <sparkle:version>33</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>{
+  "zh-Hans": "• 悬浮液态玻璃亭阁、立体橄榄枝与树懒舞台：窗口架重构为居中浮空的 22pt 同心角丸玻璃亭阁，macOS 26 原生采用 Liquid Glass（macOS 13–15 升级高通透光学磨砂）与顶部天光雾幕；宽屏左侧开辟独立树懒舞台，原版松墨心形脸小树懒在自由桌面静息打盹（0% 空闲 CPU），下方暖瓷轻语气泡随专注场景切换台词，点击可轮换轻语并抖落橄榄绿与银杏金叶粒子。\n• 「静谧专注空间」、一层场景直达与底部快捷分屏条：新增 4 组专注场景与柔暗衬底/副屏一键开关，点开顶部左侧场景胶囊即可一层直选；玻璃亭阁下方常驻悬浮暖瓷快捷分屏条（50/50、65/35、35/65、互换、撤销与轻收桌）；进入专注场景后菜单栏动态延展显示场景名，退出自动收合。\n• 顶边外探头参考纸条、右缘「随手窗」书签与树懒收桌卡片：参考纸条升级透明顶缘浮窗，小树懒探头搭爪在卡片框沿，底栏统一松绿色系；新增屏幕右缘紧贴停靠的「随手窗」松绿书签（设置可开关），点按不抢焦点即可召唤或送回；闲置窗口整理升级为温和的树懒收桌卡片并新增 15 分钟档位。\n• 极致流畅与台前调度深度打磨：后台单次读取焦点与 O(1) 增量刷新让滚动切换提速约 55 倍；台前调度侧栏窗可原生唤回桌面中央，重叠窗真实 Z 序浮顶并配防穿透 2.2pt 松绿到达光环；精简顶栏「⋯」菜单并重塑无预览卡片。\n\n本正式版目前尚未取得 Apple 公证。更新后，macOS 可能需要你重新确认辅助功能或屏幕录制权限；现有的试用或正式授权会保留在钥匙串中。",
+  "en": "• Floating Liquid Glass Pavilion, Dimensional Branch &amp; Sloth Lounge: Rebuilt the shelf as a centered 22pt floating pavilion using native Liquid Glass on macOS 26 (and airy optical frost on macOS 13–15) with a dimensional olive branch, continuous capsule crown, and dedicated left Sloth Lounge where Unau naps peacefully in Free Desktop (0% idle CPU) and flutters olive and ginkgo leaves with cycling porcelain whispers on click.\n• Quiet Focus Space, Upfront Scenes &amp; Floating Quick-Split Bar: Adds four Focus Scenes directly at the top of the scope menu, a toolbar Focus Veil / Dim Side button, a dynamic menu bar scene pill, and a floating porcelain Quick-Split Bar (50/50, 65/35, 35/65, Swap, Undo, Tidy) right beneath the pavilion.\n• Outer-Rim Peeking Reference Slips, Companion Edge Tab &amp; Sloth Tidy Card: Reference Slips now let Unau peek above the top frame with paws gripping the border and pine-tinted controls; adds an optional right-edge pine Companion bookmark tab for one-click non-activating summon/return, plus a refreshed sloth idle-tidy banner with a 15-minute option.\n• ~55x Faster Scrolling &amp; Stage Manager Polish: Background single-pass focus verification and O(1) incremental previews deliver instant switching; unstages Stage Manager sidebar windows cleanly to center stage with live Z-order raising, occlusion-clipped 2.2pt pine arrival halos, a streamlined 3-item more menu, and refined no-preview cards.\n\nThis release is ad-hoc signed and not Apple-notarized. After updating, macOS may ask you to confirm Accessibility or Screen Recording access again; your existing trial or license remains in Keychain.",
+  "ja": "• 浮遊リキッドガラスパビリオン・立体オリーブ枝・Unau ステージ：画面中央に収まる 22pt 角丸の浮遊パビリオンへ刷新し、macOS 26 の Liquid Glass（macOS 13–15 は高透過光学フロスト）と立体枝・連続カプセル頂冠を採用。広い画面では左肩に Unau ステージを設け、待機時 0% CPU で静かに居眠りし、クリックすると吹き出しの言葉が巡り葉がふわりと舞います。\n• 「静かな集中空間」・シーン直達・下部クイック分割バー：4 つの集中シーンと柔暗幕／副画面減光ボタンを頂冠バーへ直出しし、パビリオン下に 50/50・65/35・35/65・入替・戻す・軽整理のフローティングバーを常設。集中中はメニューバーにもシーン名を動的に表示します。\n• 外縁ひょっこり参照メモ・右端「サブ窓」タブ・やさしい片付けカード：参照メモは上辺から Unau が顔を覗かせ両手で枠をつかむ造形へ刷新し、相棒窓の右端松緑タブ（設定で切替可）と 15 分設定付きの休止ウインドウ整理カードを追加しました。\n• 約 55 倍高速なスクロールとステージマネージャ最適化：O(1) 差分更新とバックグラウンド確認によりクリック・スクロールを大幅に高速化。ステージマネージャ中央復帰、Z 順前面化、重なりマスク付き松緑ハロー、簡潔な「…」メニューを備えました。\n\nこの正式版はアドホック署名であり、Apple の公証は受けていません。更新後にアクセシビリティまたは画面収録の許可を改めて求められる場合がありますが、既存の試用やライセンスはキーチェーンに保持されます。"
+}
+</description>
+      <enclosure url="https://github.com/tiandankanfeng/Unau-Updates/releases/download/v0.3.0/unau-0.3.0-macos-universal.dmg" length="17472921" type="application/octet-stream" sparkle:edSignature="wbKwlOSSAI2jZnAKfLSb1Z4sbjNseGfV58i/9o3/UqNRvms67ANqLQDJSuSJMjKx6+pOP+h56pFbLhRzg0hoDA=="></enclosure>
+    </item>
+    <item>
       <title>Unau 0.3.0-beta.2</title>
       <sparkle:version>32</sparkle:version>
       <sparkle:shortVersionString>0.3.0-beta.2</sparkle:shortVersionString>
@@ -280,6 +293,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: YMwkQLthgbkCv5hz2FcN5gVcCKYAP/emi8OWzvbSvh3j3BIkv6fDBAaeKpplUA5Imn5dTrHhumyUg/Xsor2iDQ==
-length: 95222
+edSignature: OgPbjEOCiLHHt/euDeJGCKAmfGDPdNwKZg3ooSdnft26zfSDCN42t5wcxIxfXpVUEYbroFDLNXr48vzE7xw4Aw==
+length: 101077
 -->
