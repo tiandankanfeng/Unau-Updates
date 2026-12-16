@@ -4,6 +4,20 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Unau updates</title>
     <item>
+      <title>Unau 0.3.1-beta.1</title>
+      <sparkle:version>34</sparkle:version>
+      <sparkle:shortVersionString>0.3.1-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>preview</sparkle:channel>
+      <description>{
+  "zh-Hans": "• 窗口架去掉了整块毛玻璃底板。卡片之间能看见桌面，留白处仍可直接点选下方窗口。\n• 浅色和深色模式下，窗口卡片和工具栏保留各自的底色与阴影。快捷工具面板的背景也更清晰了。\n\n此测试版采用临时签名，尚未通过 Apple 公证。更新后，macOS 可能要求重新确认辅助功能或屏幕录制权限。请保留钥匙串中的试用和授权记录。",
+  "en": "• The window shelf now floats directly over your desktop. You can see and click the windows behind the gaps between cards.\n• Cards and toolbars keep their own backgrounds and shadows in both light and dark mode. The quick tools panel also has a clearer background.\n\nThis beta is ad hoc signed and has not been notarized by Apple. macOS may ask you to confirm Accessibility or Screen Recording permissions again. Keep your trial and license entries in Keychain.",
+  "ja": "• ウインドウ棚のすりガラスの背景を外しました。カードの間からデスクトップが見え、隙間から背後のウインドウを直接クリックできます。\n• ライトモードでもダークモードでも、カードとツールバーにはそれぞれの背景と影が残ります。クイックツールの背景も見やすくなりました。\n\nこのベータ版はアドホック署名で、Apple の公証を受けていません。更新後にアクセシビリティや画面収録の許可を再度求められる場合があります。キーチェーンの試用・ライセンス情報は削除せずにお使いください。"
+}
+</description>
+      <enclosure url="https://github.com/tiandankanfeng/Unau-Updates/releases/download/v0.3.1-beta.1/unau-0.3.1-beta.1-macos-universal.dmg" length="17450405" type="application/octet-stream" sparkle:edSignature="i2WmG4/8HyzWJ+ObAnkPavC5Q2EQtSvaVXz/Uu1eiODXeANPHJWv3lDNvZqfc/SEGfIQPDhg0/KKgwVvn1tmCg=="></enclosure>
+    </item>
+    <item>
       <title>Unau 0.3.0</title>
       <sparkle:version>33</sparkle:version>
       <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
@@ -293,6 +307,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: OgPbjEOCiLHHt/euDeJGCKAmfGDPdNwKZg3ooSdnft26zfSDCN42t5wcxIxfXpVUEYbroFDLNXr48vzE7xw4Aw==
-length: 101077
+edSignature: wgH3OOG7SFA9GmstA2brS2IdRl/Caimd4JKJ9vJSpUpgUWOher2HBHj2brwwNFjSdnyNcYkj9nIk5X5sgmdHAA==
+length: 103369
 -->
