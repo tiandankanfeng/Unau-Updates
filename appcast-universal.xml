@@ -4,6 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Unau updates</title>
     <item>
+      <title>Unau 0.3.1</title>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description>{
+  "zh-Hans": "• 窗口架去掉了整块毛玻璃底板。透过卡片之间的空隙，你可以看见桌面，也能直接点选下方窗口。\n• 浅色和深色模式下，卡片与工具栏各自保留底色和阴影。快捷工具面板上的文字也更清晰了。\n\n本版本采用临时签名，尚未通过 Apple 公证。更新后，macOS 可能要求重新确认辅助功能或屏幕录制权限。请保留钥匙串中的试用和授权记录。",
+  "en": "• The window shelf now floats directly over your desktop. You can see and click the windows behind the gaps between cards.\n• Cards and toolbars keep their own backgrounds and shadows in both light and dark mode. The quick tools panel also has a clearer background.\n\nThis release is ad hoc signed and has not been notarized by Apple. macOS may ask you to confirm Accessibility or Screen Recording permissions again. Keep your trial and license entries in Keychain.",
+  "ja": "• ウインドウ棚のすりガラスの背景を外しました。カードの間からデスクトップが見え、隙間から背後のウインドウを直接クリックできます。\n• ライトモードでもダークモードでも、カードとツールバーにはそれぞれの背景と影が残ります。クイックツールの背景も見やすくなりました。\n\nこのバージョンはアドホック署名で、Apple の公証を受けていません。更新後にアクセシビリティや画面収録の許可を再度求められる場合があります。キーチェーンの試用・ライセンス情報は削除せずにお使いください。"
+}
+</description>
+      <enclosure url="https://github.com/tiandankanfeng/Unau-Updates/releases/download/v0.3.1/unau-0.3.1-macos-universal.dmg" length="17450384" type="application/octet-stream" sparkle:edSignature="LZ4hCbwP/mnIS0HclsyK4zTrbT4DekAiB0+jjSxnoy+/Je20kJCr3N1UYqGVJ5mE4hwSREn2QQ+7RQm1aExnCA=="></enclosure>
+    </item>
+    <item>
       <title>Unau 0.3.1-beta.1</title>
       <sparkle:version>34</sparkle:version>
       <sparkle:shortVersionString>0.3.1-beta.1</sparkle:shortVersionString>
@@ -307,6 +320,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: wgH3OOG7SFA9GmstA2brS2IdRl/Caimd4JKJ9vJSpUpgUWOher2HBHj2brwwNFjSdnyNcYkj9nIk5X5sgmdHAA==
-length: 103369
+edSignature: lLXpKffrIp1z7++z9UR761mYFpwfDmoBxmON5J+Kyi5uMyw+PbZIjyprcqOxj9UzMmgtPRGki2wDKGuEjrtVDw==
+length: 105596
 -->
